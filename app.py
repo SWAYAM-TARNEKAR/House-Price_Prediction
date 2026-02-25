@@ -2,7 +2,7 @@ import pandas as pd
 import streamlit as st
 import joblib
 
-model = joblib.load('house_price_model.jb')
+model = joblib.load('house_price_model.joblib')
 
 st.title('House Price Prediction')
 st.write('Enter the details of the house to predict its price.')
